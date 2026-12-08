@@ -1,5 +1,7 @@
 # Changelog
 
+## 2026-12-08 -- Daily update (22 pairs)
+
 ## 2026-12-04 -- Daily update (22 pairs)
 
 ## 2026-12-03 -- Daily update (22 pairs)
